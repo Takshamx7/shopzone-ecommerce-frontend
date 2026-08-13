@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620">
+  <rect width="800" height="620" fill="#dbeafe"/>
+  <rect x="70" y="70" width="660" height="480" rx="34" fill="#ffffff" opacity="0.82"/>
+  <circle cx="400" cy="260" r="125" fill="#172033" opacity="0.08"/>
+  <text x="400" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#172033">10</text>
+  <text x="400" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#172033">VisionView</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">Electronics</text>
+</svg>
